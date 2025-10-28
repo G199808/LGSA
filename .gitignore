@@ -1,0 +1,38 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.env/
+.venv/
+venv/
+env/
+
+# IDE and editor files
+.idea/
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Output and temporary data
+output/
+temp/
+temp_data/
+logs/
+
+# Excel/CSV intermediate data
+*.csv
+*.xlsx
+
+# Model checkpoints or large files
+*.pt
+*.pth
+*.h5
+*.pkl
